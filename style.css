@@ -1,0 +1,73 @@
+body {
+    margin: 0px;
+    font-family: "Red Hat Display", sans-serif;
+    background-color: #E1E9FF;
+    background-image: url(/images/pattern-background-desktop.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+
+}
+
+.musicsection {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    width: 260px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #F8F9FE;
+}
+
+.musicsection img {
+    padding-top: 10px;
+}
+
+.musicsection p {
+    padding-top: 8px;
+    background-color: #F8F9FE;
+}
+
+button {
+    background-color: #382AE1;
+    color: white;
+    margin-top: 20px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 70px;
+    padding-right: 70px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.musictext {
+    line-height: 0;
+    padding-right: 20px;
+}
+
+.innercard {
+    margin-top: 30px;
+    border: 1px solid whitesmoke;
+    border-radius: 20px;
+    width: 450px;
+    background-color: #FFFFFF;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+
+}
+
+.firstimg {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.musicsection p a {
+    color: #4238C1;
+}
+
+.orderbtn {
+    cursor: pointer;
+    color: #4c4c4e;
+}
